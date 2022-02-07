@@ -1,8 +1,8 @@
 ## Introduction
 
-* [Persistent Volumes and ZooKeeper](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/introduction.md)
 * [Architecture](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/architecture.md)
-* [Operator Configuration in Details](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/operator_configuration.md)
+* [Persistent Volumes and ZooKeeper](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/introduction.md)
+* [Operator Configuration](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/operator_configuration.md)
 * [Storage](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/storage.md)
 
 ## Quick Start 🚄 
