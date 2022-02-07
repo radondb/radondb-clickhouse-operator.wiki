@@ -9,7 +9,7 @@
 
 * [Quick Start](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/quick_start.md)
 
-## 🔎 RadonDB ClickHouse Operator
+## 🔎 Mgt Operator
 
 * [How to Install Operator in Details](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/operator_installation_details.md)
 * [How to Upgrade Operator to A Different Version](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/operator_upgrade.md)
