@@ -25,7 +25,7 @@
 * [How to Add Replication](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/chi_update_add_replication.md)
 * [How to Update Version](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/chi_update_clickhouse_version.md)
 
-## Monitor
+## Monitoring
 
 * [How to Set Up Monitoring](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/monitoring_setup.md)
 * [How to Set Up Prometheus](https://github.com/radondb/radondb-clickhouse-operator/tree/master/docs/prometheus_setup.md)
