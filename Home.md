@@ -20,7 +20,7 @@
 
 The RadonDB ClickHouse Operator for Kubernetes currently provides the following:
 
-- Creates ClickHouse clusters based on Custom Resource [specification][https://github.com/radondb/radondb-clickhouse-operator/blob/master/docs/chi-examples/99-clickhouseinstallation-max.yaml] provided
+- Creates ClickHouse clusters based on Custom Resource [specification](https://github.com/radondb/radondb-clickhouse-operator/blob/master/docs/chi-examples/99-clickhouseinstallation-max.yaml) provided
 - Customized storage provisioning (VolumeClaim templates)
 - Customized pod templates
 - Customized service templates for endpoints
