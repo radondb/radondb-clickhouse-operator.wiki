@@ -8,7 +8,7 @@
 
 [ClickHouse](https://clickhouse.tech/) is a column-oriented database management system (DBMS) for online analytical processing of queries (OLAP).
 
-[RadonDB ClickHouse](https://github.com/radondb/clickhouse/tree/chronus-21.1.3.32) is an open-source, cloud-native, highly availability cluster solutions based on [ClickHouse](https://clickhouse.tech/) and [ClickHouse Operator](https://github.com/Altinity/clickhouse-operator). RadonDB ClickHouse Kubernetes is committed to creating ClickHouse clusters on Kubernetes quickly and easily.
+RadonDB ClickHouse is an open-source, cloud-native, highly availability cluster solutions based on [ClickHouse](https://clickhouse.tech/) and [ClickHouse Operator](https://github.com/Altinity/clickhouse-operator). RadonDB ClickHouse Operator is committed to creating ClickHouse clusters on Kubernetes quickly and easily.
 
 - Provide  features such as high availability, PB storage, real-time analytical, architectural stability  and scalability.
 - Milliseconds of hundreds of billions data query performance, and support custom graphical rendering of query results.
